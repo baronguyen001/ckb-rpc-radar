@@ -1,0 +1,20 @@
+{
+ "schema": "ckb-rpc-radar/config/v1",
+ "endpoints": [
+  {
+   "name": "mainnet-ckb-dev",
+   "network": "mainnet",
+   "url": "https://mainnet.ckb.dev/rpc"
+  },
+  {
+   "name": "testnet-ckb-dev",
+   "network": "testnet",
+   "url": "https://testnet.ckb.dev/rpc"
+  }
+ ],
+ "methods": [
+  "get_tip_header",
+  "get_blockchain_info",
+  "get_fee_rate_statistics"
+ ]
+}

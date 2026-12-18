@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CKB RPC Radar</title>
+<style>
+:root{color-scheme:light dark;--bg:#0b0f14;--card:#121821;--line:#243040;--text:#e6edf3;--muted:#8b98a8;--ok:#3fb950;--warn:#d29922;--bad:#f85149;--accent:#58a6ff}
+*{box-sizing:border-box}body{margin:0;padding:24px;background:var(--bg);color:var(--text);font:14px/1.5 ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:16px;margin:28px 0 10px}.sub{color:var(--muted);margin:0 0 20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.card .k{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.card .v{font-size:22px;font-weight:600;margin-top:4px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{color:var(--muted);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.03em}
+tr:last-child td{border-bottom:0}
+.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}.muted{color:var(--muted)}
+.wrap{overflow-x:auto;border-radius:10px}
+footer{margin-top:28px;color:var(--muted);font-size:12px}
+code{background:#1c2531;padding:1px 5px;border-radius:4px}
+</style></head>
+<body>
+<h1>CKB RPC Radar</h1>
+<p class="sub">Read-only latency / error / tip-lag measurements for public CKB RPC endpoints.
+No wallet, no keys, no transactions. Times in milliseconds.</p>
+<div class="cards"><div class="card"><div class="k">Endpoints</div><div class="v">2/2</div></div><div class="card"><div class="k">Max tip lag</div><div class="v">0 blocks</div></div><div class="card"><div class="k">Last run (UTC)</div><div class="v">2026-12-18T05:43:12+00:00</div></div><div class="card"><div class="k">Samples / method</div><div class="v">2</div></div></div>
+<h2>Latest run</h2>
+<div class="wrap"><table><thead><tr><th>Endpoint</th><th>Network</th><th>Status</th><th>Tip</th><th>Tip lag</th><th>get_tip_header p50</th><th>p95</th><th>Err</th><th>get_blockchain_info p50</th><th>p95</th><th>Err</th><th>get_fee_rate_statistics p50</th><th>p95</th><th>Err</th></tr></thead><tbody><tr><td>mainnet-ckb-dev</td><td>mainnet</td><td><span class="ok">OK</span></td><td>21288404</td><td class="ok">0</td><td>323.5</td><td>390.3</td><td>0%</td><td>258.6</td><td>295.4</td><td>0%</td><td>263.0</td><td>312.7</td><td>0%</td></tr><tr><td>testnet-ckb-dev</td><td>testnet</td><td><span class="ok">OK</span></td><td>23424546</td><td class="ok">0</td><td>304.0</td><td>328.2</td><td>0%</td><td>323.5</td><td>603.2</td><td>0%</td><td>244.2</td><td>247.8</td><td>0%</td></tr></tbody></table></div>
+<h2>Recent history</h2>
+<div class="wrap"><table><thead><tr><th>Run (UTC)</th><th>Endpoint</th><th>Tip</th><th>Tip lag</th><th>Tip p50</th><th>Tip p95</th></tr></thead>
+<tbody><tr><td>2026-12-18T05:43:12+00:00</td><td>mainnet-ckb-dev</td><td>21288404</td><td class="ok">0</td><td>323.5</td><td>390.3</td></tr><tr><td>2026-12-18T05:43:12+00:00</td><td>testnet-ckb-dev</td><td>23424546</td><td class="ok">0</td><td>304.0</td><td>328.2</td></tr><tr><td>2026-12-18T05:42:36+00:00</td><td>mainnet-ckb-dev</td><td>21288397</td><td class="ok">0</td><td>423.8</td><td>848.7</td></tr><tr><td>2026-12-18T05:42:36+00:00</td><td>testnet-ckb-dev</td><td>23424542</td><td class="ok">0</td><td>284.4</td><td>483.0</td></tr><tr><td>2026-12-18T05:41:23+00:00</td><td>mainnet-ckb-dev</td><td>21288390</td><td class="ok">0</td><td>297.8</td><td>436.0</td></tr><tr><td>2026-12-18T05:41:23+00:00</td><td>testnet-ckb-dev</td><td>23424530</td><td class="ok">0</td><td>277.5</td><td>313.1</td></tr></tbody></table></div>
+<footer>Method: 2 samples per method, 5.0 s timeout, sequential calls, GitHub-hosted runner location.
+Numbers are indicative, not a universal ranking. Source: <code>ckb-rpc-radar</code>.</footer>
+</body></html>

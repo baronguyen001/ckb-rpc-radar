@@ -1,0 +1,109 @@
+{
+ "schema": "ckb-rpc-radar/v1",
+ "run_at": "2026-12-18T05:43:12+00:00",
+ "runner": {
+  "platform": "Windows",
+  "release": "11",
+  "python": "3.13.5"
+ },
+ "settings": {
+  "samples": 2,
+  "timeout_s": 5.0,
+  "methods": [
+   "get_tip_header",
+   "get_blockchain_info",
+   "get_fee_rate_statistics"
+  ]
+ },
+ "summary": {
+  "endpoints_total": 2,
+  "endpoints_ok": 2,
+  "endpoints_failed": 0,
+  "max_tip_by_network": {
+   "mainnet": 21288404,
+   "testnet": 23424546
+  }
+ },
+ "endpoints": [
+  {
+   "name": "mainnet-ckb-dev",
+   "url": "https://mainnet.ckb.dev/rpc",
+   "network": "mainnet",
+   "ok": true,
+   "tip_number": 21288404,
+   "methods": [
+    {
+     "method": "get_tip_header",
+     "samples_total": 2,
+     "samples_ok": 2,
+     "error_rate": 0.0,
+     "p50_ms": 323.5,
+     "p95_ms": 390.3,
+     "min_ms": 323.5,
+     "max_ms": 390.3
+    },
+    {
+     "method": "get_blockchain_info",
+     "samples_total": 2,
+     "samples_ok": 2,
+     "error_rate": 0.0,
+     "p50_ms": 258.6,
+     "p95_ms": 295.4,
+     "min_ms": 258.6,
+     "max_ms": 295.4
+    },
+    {
+     "method": "get_fee_rate_statistics",
+     "samples_total": 2,
+     "samples_ok": 2,
+     "error_rate": 0.0,
+     "p50_ms": 263.0,
+     "p95_ms": 312.7,
+     "min_ms": 263.0,
+     "max_ms": 312.7
+    }
+   ],
+   "tip_lag": 0
+  },
+  {
+   "name": "testnet-ckb-dev",
+   "url": "https://testnet.ckb.dev/rpc",
+   "network": "testnet",
+   "ok": true,
+   "tip_number": 23424546,
+   "methods": [
+    {
+     "method": "get_tip_header",
+     "samples_total": 2,
+     "samples_ok": 2,
+     "error_rate": 0.0,
+     "p50_ms": 304.0,
+     "p95_ms": 328.2,
+     "min_ms": 304.0,
+     "max_ms": 328.2
+    },
+    {
+     "method": "get_blockchain_info",
+     "samples_total": 2,
+     "samples_ok": 2,
+     "error_rate": 0.0,
+     "p50_ms": 323.5,
+     "p95_ms": 603.2,
+     "min_ms": 323.5,
+     "max_ms": 603.2
+    },
+    {
+     "method": "get_fee_rate_statistics",
+     "samples_total": 2,
+     "samples_ok": 2,
+     "error_rate": 0.0,
+     "p50_ms": 244.2,
+     "p95_ms": 247.8,
+     "min_ms": 244.2,
+     "max_ms": 247.8
+    }
+   ],
+   "tip_lag": 0
+  }
+ ]
+}
