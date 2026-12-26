@@ -10,6 +10,16 @@
    "name": "testnet-ckb-dev",
    "network": "testnet",
    "url": "https://testnet.ckb.dev/rpc"
+  },
+  {
+   "name": "mainnet-ckbapp-dev",
+   "network": "mainnet",
+   "url": "https://mainnet.ckbapp.dev"
+  },
+  {
+   "name": "testnet-ckbapp-dev",
+   "network": "testnet",
+   "url": "https://testnet.ckbapp.dev"
   }
  ],
  "methods": [

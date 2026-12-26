@@ -96,17 +96,9 @@ if history is empty). It has no JavaScript, no external fonts, and no network ca
 `--report reports/latest.md` renders a Markdown summary (endpoint table + incidents) from the same
 history. It is a draft for a weekly report, not a substitute for human review.
 
-## GitHub Action
+## Schedule
 
-`.github/workflows/radar.yml` runs hourly, measures, commits `data/` and `site/`, and deploys
-`site/` to GitHub Pages. Enable Pages (Source: GitHub Actions) once in repository settings.
-
-Notes:
-
-- The commit step uses the built-in `GITHUB_TOKEN`; if `main` is protected, allow the bot to push
-  or move the data commit to a separate branch.
-- Hourly is deliberate: 24 runs/day × 14 days ≈ 336 lines in `history.jsonl`. Do not run every minute.
-- The workflow is scheduled at minute 17 to avoid the top-of-hour rush.
+There is no automatic schedule yet. Runs so far were started by hand, so the history is short.
 
 ## Add an endpoint
 
@@ -120,6 +112,8 @@ Rules:
 
 - Read-only, public, no API key in the URL or config.
 - Respect the operator's rate limits. The default is 3 samples per method, 200 ms apart.
+- The four listed endpoints answer HTTP 403 to the default `Python-urllib` user agent (checked 26 December
+  2026). This tool sends its own user agent.
 - If the endpoint returns 429, do not lower the interval; add it to your own fork or wait.
 
 ## Methodology and limitations
@@ -140,8 +134,15 @@ Rules:
 - Do not add a config with credentials. Do not commit `.env`.
 - The tool never signs or sends a transaction.
 
+## Related
+
+[ckb-witness](https://github.com/pennyops/ckb-witness) cross-checks CKB RPC sources for lag and disagreement,
+including block hashes and the indexer. Use it if you need to know whether an endpoint is correct. This repo
+only records latency, errors and tip lag over time.
+
 ## Roadmap (v2)
 
+- Hourly run on GitHub Actions.
 - Add `get_block_by_number` (recent tip) and `get_transaction` (known fixture) with params.
 - Multi-region runners (GitHub matrix) to separate endpoint latency from runner location.
 - Weekly Markdown report generated from `history.jsonl`.
