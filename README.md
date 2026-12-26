@@ -98,7 +98,9 @@ history. It is a draft for a weekly report, not a substitute for human review.
 
 ## Schedule
 
-There is no automatic schedule yet. Runs so far were started by hand, so the history is short.
+`.github/workflows/radar.yml` measures once an hour from a GitHub runner and commits the result. GitHub may start
+a scheduled run late or skip it. Runs before the workflow was added were started by hand from Vietnam, so their
+latency cannot be compared with later ones.
 
 ## Add an endpoint
 
@@ -142,7 +144,6 @@ only records latency, errors and tip lag over time.
 
 ## Roadmap (v2)
 
-- Hourly run on GitHub Actions.
 - Add `get_block_by_number` (recent tip) and `get_transaction` (known fixture) with params.
 - Multi-region runners (GitHub matrix) to separate endpoint latency from runner location.
 - Weekly Markdown report generated from `history.jsonl`.
