@@ -1,6 +1,6 @@
 {
  "schema": "ckb-rpc-radar/v1",
- "run_at": "2026-12-31T10:52:51+00:00",
+ "run_at": "2026-12-31T18:44:46+00:00",
  "runner": {
   "platform": "Linux",
   "release": "7.0.0-1024-azure",
@@ -20,8 +20,8 @@
   "endpoints_ok": 4,
   "endpoints_failed": 0,
   "max_tip_by_network": {
-   "mainnet": 21399986,
-   "testnet": 23567276
+   "mainnet": 21402734,
+   "testnet": 23570789
   }
  },
  "endpoints": [
@@ -30,77 +30,77 @@
    "url": "https://mainnet.ckb.dev/rpc",
    "network": "mainnet",
    "ok": true,
-   "tip_number": 21399986,
+   "tip_number": 21402733,
    "methods": [
     {
      "method": "get_tip_header",
      "samples_total": 3,
      "samples_ok": 3,
      "error_rate": 0.0,
-     "p50_ms": 26.3,
-     "p95_ms": 86.2,
-     "min_ms": 26.3,
-     "max_ms": 86.2
+     "p50_ms": 111.7,
+     "p95_ms": 155.1,
+     "min_ms": 102.9,
+     "max_ms": 155.1
     },
     {
      "method": "get_blockchain_info",
      "samples_total": 3,
      "samples_ok": 3,
      "error_rate": 0.0,
-     "p50_ms": 35.9,
-     "p95_ms": 44.7,
-     "min_ms": 32.1,
-     "max_ms": 44.7
+     "p50_ms": 99.0,
+     "p95_ms": 103.4,
+     "min_ms": 96.3,
+     "max_ms": 103.4
     },
     {
      "method": "get_fee_rate_statistics",
      "samples_total": 3,
      "samples_ok": 3,
      "error_rate": 0.0,
-     "p50_ms": 25.5,
-     "p95_ms": 26.5,
-     "min_ms": 25.2,
-     "max_ms": 26.5
+     "p50_ms": 98.8,
+     "p95_ms": 104.3,
+     "min_ms": 95.4,
+     "max_ms": 104.3
     }
    ],
-   "tip_lag": 0
+   "tip_lag": 1
   },
   {
    "name": "testnet-ckb-dev",
    "url": "https://testnet.ckb.dev/rpc",
    "network": "testnet",
    "ok": true,
-   "tip_number": 23567276,
+   "tip_number": 23570789,
    "methods": [
     {
      "method": "get_tip_header",
      "samples_total": 3,
      "samples_ok": 3,
      "error_rate": 0.0,
-     "p50_ms": 26.4,
-     "p95_ms": 45.4,
-     "min_ms": 23.8,
-     "max_ms": 45.4
+     "p50_ms": 189.7,
+     "p95_ms": 242.7,
+     "min_ms": 105.6,
+     "max_ms": 242.7
     },
     {
      "method": "get_blockchain_info",
      "samples_total": 3,
      "samples_ok": 3,
      "error_rate": 0.0,
-     "p50_ms": 24.2,
-     "p95_ms": 28.1,
-     "min_ms": 22.6,
-     "max_ms": 28.1
+     "p50_ms": 108.5,
+     "p95_ms": 181.8,
+     "min_ms": 95.0,
+     "max_ms": 181.8
     },
     {
      "method": "get_fee_rate_statistics",
      "samples_total": 3,
      "samples_ok": 3,
      "error_rate": 0.0,
-     "p50_ms": 18.9,
-     "p95_ms": 24.5,
-     "min_ms": 17.8,
-     "max_ms": 24.5
+     "p50_ms": 181.0,
+     "p95_ms": 197.0,
+     "min_ms": 179.7,
+     "max_ms": 197.0
     }
    ],
    "tip_lag": 0
@@ -110,37 +110,37 @@
    "url": "https://mainnet.ckbapp.dev",
    "network": "mainnet",
    "ok": true,
-   "tip_number": 21399986,
+   "tip_number": 21402734,
    "methods": [
     {
      "method": "get_tip_header",
      "samples_total": 3,
      "samples_ok": 3,
      "error_rate": 0.0,
-     "p50_ms": 321.6,
-     "p95_ms": 410.8,
-     "min_ms": 173.1,
-     "max_ms": 410.8
+     "p50_ms": 304.4,
+     "p95_ms": 534.9,
+     "min_ms": 222.8,
+     "max_ms": 534.9
     },
     {
      "method": "get_blockchain_info",
      "samples_total": 3,
      "samples_ok": 3,
      "error_rate": 0.0,
-     "p50_ms": 170.2,
-     "p95_ms": 173.8,
-     "min_ms": 167.9,
-     "max_ms": 173.8
+     "p50_ms": 223.8,
+     "p95_ms": 235.2,
+     "min_ms": 220.8,
+     "max_ms": 235.2
     },
     {
      "method": "get_fee_rate_statistics",
      "samples_total": 3,
      "samples_ok": 3,
      "error_rate": 0.0,
-     "p50_ms": 168.3,
-     "p95_ms": 169.4,
-     "min_ms": 168.3,
-     "max_ms": 169.4
+     "p50_ms": 236.5,
+     "p95_ms": 486.9,
+     "min_ms": 230.6,
+     "max_ms": 486.9
     }
    ],
    "tip_lag": 0
@@ -150,37 +150,37 @@
    "url": "https://testnet.ckbapp.dev",
    "network": "testnet",
    "ok": true,
-   "tip_number": 23567276,
+   "tip_number": 23570789,
    "methods": [
     {
      "method": "get_tip_header",
      "samples_total": 3,
      "samples_ok": 3,
      "error_rate": 0.0,
-     "p50_ms": 131.8,
-     "p95_ms": 147.3,
-     "min_ms": 127.3,
-     "max_ms": 147.3
+     "p50_ms": 228.2,
+     "p95_ms": 392.2,
+     "min_ms": 194.8,
+     "max_ms": 392.2
     },
     {
      "method": "get_blockchain_info",
      "samples_total": 3,
      "samples_ok": 3,
      "error_rate": 0.0,
-     "p50_ms": 131.3,
-     "p95_ms": 236.6,
-     "min_ms": 130.5,
-     "max_ms": 236.6
+     "p50_ms": 190.9,
+     "p95_ms": 198.7,
+     "min_ms": 186.0,
+     "max_ms": 198.7
     },
     {
      "method": "get_fee_rate_statistics",
      "samples_total": 3,
      "samples_ok": 3,
      "error_rate": 0.0,
-     "p50_ms": 128.2,
-     "p95_ms": 138.2,
-     "min_ms": 126.3,
-     "max_ms": 138.2
+     "p50_ms": 189.7,
+     "p95_ms": 197.0,
+     "min_ms": 189.6,
+     "max_ms": 197.0
     }
    ],
    "tip_lag": 0

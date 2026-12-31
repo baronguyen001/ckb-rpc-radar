@@ -1,17 +1,17 @@
 # CKB RPC Radar — weekly report
 
-- Period: 2026-12-18T05:41:23+00:00 → 2026-12-31T10:52:51+00:00 (UTC)
-- Runs: 23
+- Period: 2026-12-18T05:41:23+00:00 → 2026-12-31T18:44:46+00:00 (UTC)
+- Runs: 24
 - Source: `data/history.jsonl`; method: read-only JSON-RPC calls, see README.
 
 ## Endpoint summary
 
 | Endpoint | Network | Runs | OK runs | Max tip lag | Avg p50 (ms) | Avg p95 (ms) | Avg error rate |
 |---|---|---:|---:|---:|---:|---:|---:|
-| mainnet-ckb-dev | mainnet | 23 | 23 | 1 | 142.8 | 202.4 | 0 |
-| mainnet-ckbapp-dev | mainnet | 20 | 20 | 0 | 269.9 | 336.0 | 0 |
-| testnet-ckb-dev | testnet | 23 | 23 | 3 | 156.9 | 216.2 | 0 |
-| testnet-ckbapp-dev | testnet | 20 | 20 | 0 | 211.5 | 346.7 | 0 |
+| mainnet-ckb-dev | mainnet | 24 | 24 | 1 | 141.2 | 199.0 | 0 |
+| mainnet-ckbapp-dev | mainnet | 21 | 21 | 0 | 269.2 | 340.0 | 0 |
+| testnet-ckb-dev | testnet | 24 | 24 | 3 | 157.0 | 215.8 | 0 |
+| testnet-ckbapp-dev | testnet | 21 | 21 | 0 | 211.1 | 342.7 | 0 |
 
 ## Incidents
 
